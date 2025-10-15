@@ -1,0 +1,21 @@
+CREATE DATABASE employee_crud;
+
+USE employee_crud;
+
+CREATE TABLE employee (
+  id INT PRIMARY KEY AUTO_INCREMENT,
+  name VARCHAR(50),
+  gender VARCHAR(10),
+  designation VARCHAR(50),
+  salary DECIMAL(10,2),
+  city VARCHAR(50),
+  email VARCHAR(100),
+  mobile VARCHAR(15)
+);
+
+CREATE TABLE user_login (
+  username VARCHAR(50) PRIMARY KEY,
+  password VARCHAR(50)
+);
+
+INSERT INTO user_login VALUES ('admin', 'admin123');
